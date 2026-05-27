@@ -1,0 +1,2038 @@
+{
+  "orders": {
+    "USDT-M:1000BONKUSDC:long": {
+      "openedAtTs": 1774804446977,
+      "scaleOut": {
+        "executed": []
+      },
+      "peakPrice": 0.00601191,
+      "troughPrice": 0.005487,
+      "maxProfitPct": 6.688731144631754,
+      "minProfitPct": -2.626441881100276,
+      "stage": "profit_lock",
+      "key": "USDT-M:1000BONKUSDC:long",
+      "lastProfitPct": 5.0754214729369975,
+      "lastSeenTs": 1775034527748,
+      "lastObservedPnlUsdt": 0.30481472,
+      "lastObservedPnlTs": 1775034527748,
+      "entryPrice": 0.005635,
+      "lastMarkPrice": 0.005921,
+      "local": {
+        "mode": "client",
+        "sl": {
+          "triggerPrice": 0.005658
+        },
+        "tp": {
+          "triggerPrice": 0.006013,
+          "callbackRatio": 0.24,
+          "activated": false
+        }
+      },
+      "sl": {
+        "triggerPrice": 0.005658,
+        "clientOid": null
+      },
+      "tp": {
+        "triggerPrice": 0.006013,
+        "callbackRatio": 0.24,
+        "clientOid": null
+      },
+      "lastSize": 1064,
+      "lastUpdateTs": 1775034528167
+    },
+    "USDT-M:UNIUSDC:long": {
+      "openedAtTs": 1774824319347,
+      "scaleOut": {
+        "executed": []
+      },
+      "peakPrice": 3.66508619,
+      "troughPrice": 3.26758942,
+      "maxProfitPct": 11.063217878787878,
+      "minProfitPct": -0.982138787878777,
+      "stage": "profit_lock",
+      "key": "USDT-M:UNIUSDC:long",
+      "lastProfitPct": 8.454545454545466,
+      "lastSeenTs": 1775034527748,
+      "lastObservedPnlUsdt": 0.558,
+      "lastObservedPnlTs": 1775034527748,
+      "entryPrice": 3.3,
+      "lastMarkPrice": 3.579,
+      "local": {
+        "mode": "client",
+        "sl": {
+          "triggerPrice": 3.314
+        },
+        "tp": {
+          "triggerPrice": 3.666,
+          "callbackRatio": 0.24,
+          "activated": false
+        }
+      },
+      "sl": {
+        "triggerPrice": 3.314,
+        "clientOid": null
+      },
+      "tp": {
+        "triggerPrice": 3.666,
+        "callbackRatio": 0.24,
+        "clientOid": null
+      },
+      "lastSize": 2,
+      "lastUpdateTs": 1775034528572
+    },
+    "USDT-M:RIVERUSDT:long": {
+      "openedAtTs": 1774876006723,
+      "peakPrice": 18.364,
+      "troughPrice": 13.742,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "profit_lock",
+      "maxProfitPct": 31.171428571428578,
+      "minProfitPct": -1.8428571428571368,
+      "key": "USDT-M:RIVERUSDT:long",
+      "lastProfitPct": -0.011168551724142715,
+      "lastSeenTs": 1775049380635,
+      "lastObservedPnlUsdt": -0.00161944,
+      "lastObservedPnlTs": 1775049380635,
+      "entryPrice": 14.5,
+      "lastMarkPrice": 14.49838056,
+      "local": {
+        "mode": "client",
+        "sl": {
+          "triggerPrice": 14.056
+        },
+        "tp": {
+          "triggerPrice": 18.358,
+          "callbackRatio": 0.7,
+          "activated": false
+        }
+      },
+      "sl": {
+        "triggerPrice": 18.238
+      },
+      "tp": {
+        "callbackRatio": 0.87
+      },
+      "lastSize": 1.4,
+      "lastUpdateTs": 1775034529385,
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775049381247,
+        "clientOid": "mcl_defaul_riverusdt_l_mng2kkh5"
+      }
+    },
+    "USDT-M:MEWUSDT:long": {
+      "openedAtTs": 1774888141445,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "peakPrice": 0.0005897,
+      "troughPrice": 0.0005317,
+      "maxProfitPct": 5.775784753363213,
+      "minProfitPct": -4.627802690582975,
+      "key": "USDT-M:MEWUSDT:long",
+      "lastProfitPct": 4.143497757847527,
+      "lastSeenTs": 1775034527748,
+      "lastObservedPnlUsdt": 0.2486022,
+      "lastObservedPnlTs": 1775034527748,
+      "protectionPendingReason": "invalid_stop_price",
+      "protectionPendingUntilTs": 1775034648980
+    },
+    "USDT-M:DAMUSDT:long": {
+      "openedAtTs": 1775046929051,
+      "peakPrice": 0.04167016,
+      "troughPrice": 0.04058,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 1.634536585365844,
+      "minProfitPct": -1.0243902439024481,
+      "key": "USDT-M:DAMUSDT:long",
+      "lastProfitPct": 1.634536585365844,
+      "lastSeenTs": 1775050161058,
+      "lastObservedPnlUsdt": 0.16284888,
+      "lastObservedPnlTs": 1775050161058,
+      "entryPrice": 0.041,
+      "lastMarkPrice": 0.04167016,
+      "sl": {
+        "triggerPrice": 0.0492
+      },
+      "tp": {
+        "callbackRatio": 1.35
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050161367,
+        "clientOid": "mcl_defaul_damusdt_l_mng31af6"
+      }
+    },
+    "USDT-M:RAVEUSDT:long": {
+      "openedAtTs": 1775047029141,
+      "peakPrice": 0.25732424,
+      "troughPrice": 0.24805904,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 2.4583874178777614,
+      "minProfitPct": -1.2307226756918082,
+      "key": "USDT-M:RAVEUSDT:long",
+      "lastProfitPct": 0.031211764705889513,
+      "lastSeenTs": 1775049440681,
+      "lastObservedPnlUsdt": 0.00183057,
+      "lastObservedPnlTs": 1775049440681,
+      "entryPrice": 0.255,
+      "lastMarkPrice": 0.25507959,
+      "sl": {
+        "triggerPrice": 0.30138
+      },
+      "tp": {
+        "callbackRatio": 1.97
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775049440987,
+        "clientOid": "mcl_defaul_raveusdt_l_mng2lukq"
+      }
+    },
+    "USDT-M:TRXUSDT:long": {
+      "openedAtTs": 1775047329302,
+      "peakPrice": 0.31561274,
+      "troughPrice": 0.31499,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.13094543147208837,
+      "minProfitPct": -0.003174603174606349,
+      "key": "USDT-M:TRXUSDT:long",
+      "lastProfitPct": -0.003174603174606349,
+      "lastSeenTs": 1775052300732,
+      "lastObservedPnlUsdt": -0.00095,
+      "lastObservedPnlTs": 1775052300732,
+      "entryPrice": 0.315,
+      "lastMarkPrice": 0.31499,
+      "sl": {
+        "triggerPrice": 0.37824
+      },
+      "tp": {
+        "callbackRatio": 0.25
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775052300734,
+        "clientOid": "mcl_defaul_trxusdt_l_mng4b563"
+      }
+    },
+    "USDT-M:CLOUSDT:long": {
+      "openedAtTs": 1775047529376,
+      "peakPrice": 0.07817,
+      "troughPrice": 0.07350227,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 3.126649076517146,
+      "minProfitPct": -1.5016358839050297,
+      "key": "USDT-M:CLOUSDT:long",
+      "lastProfitPct": 3.1028100263852085,
+      "lastSeenTs": 1775054435629,
+      "lastObservedPnlUsdt": 0.46333021,
+      "lastObservedPnlTs": 1775054435629,
+      "entryPrice": 0.0758,
+      "lastMarkPrice": 0.07815193,
+      "sl": {
+        "triggerPrice": 0.09096
+      },
+      "tp": {
+        "callbackRatio": 2.99
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775054437145,
+        "clientOid": "mcl_defaul_clousdt_l_mng5kxms"
+      }
+    },
+    "USDT-M:BEATUSDT:long": {
+      "openedAtTs": 1775047629456,
+      "peakPrice": 0.43375799,
+      "troughPrice": 0.4261,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.6399048723897883,
+      "minProfitPct": -1.1368909512761058,
+      "key": "USDT-M:BEATUSDT:long",
+      "lastProfitPct": -1.1368909512761058,
+      "lastSeenTs": 1775051201627,
+      "lastObservedPnlUsdt": -0.098,
+      "lastObservedPnlTs": 1775051201627,
+      "entryPrice": 0.431,
+      "lastMarkPrice": 0.4261,
+      "sl": {
+        "triggerPrice": 0.427
+      },
+      "tp": {
+        "callbackRatio": 1.6
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051202214,
+        "clientOid": "mcl_defaul_beatusdt_l_mng3nlbf"
+      }
+    },
+    "USDT-M:GWEIUSDT:short": {
+      "openedAtTs": 1775047749557,
+      "peakPrice": 0.053514,
+      "troughPrice": 0.05125292,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 2.2841890526396016,
+      "minProfitPct": -2.0266534479800224,
+      "key": "USDT-M:GWEIUSDT:short",
+      "lastProfitPct": 2.2841890526396016,
+      "lastSeenTs": 1775048780280,
+      "lastObservedPnlUsdt": 0.20726784,
+      "lastObservedPnlTs": 1775048780280,
+      "entryPrice": 0.052451,
+      "lastMarkPrice": 0.05125292,
+      "sl": {
+        "triggerPrice": 0.04196
+      },
+      "tp": {
+        "callbackRatio": 2.32
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775048780575,
+        "clientOid": "mcl_defaul_gweiusdt_s_mng27orm"
+      }
+    },
+    "USDT-M:POWERUSDT:long": {
+      "openedAtTs": 1775047869641,
+      "peakPrice": 0.07418,
+      "troughPrice": 0.07378138,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.3110209601081732,
+      "minProfitPct": -0.22801893171062637,
+      "key": "USDT-M:POWERUSDT:long",
+      "lastProfitPct": -0.22801893171062637,
+      "lastSeenTs": 1775048410031,
+      "lastObservedPnlUsdt": -0.02495576,
+      "lastObservedPnlTs": 1775048410031,
+      "entryPrice": 0.07395,
+      "lastMarkPrice": 0.07378138,
+      "sl": {
+        "triggerPrice": 0.07382
+      },
+      "tp": {
+        "callbackRatio": 0.49
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775048410632,
+        "clientOid": "mcl_defaul_powerusdt_l_mng1zrjm"
+      }
+    },
+    "USDT-M:IRUSDT:long": {
+      "openedAtTs": 1775048450199,
+      "peakPrice": 0.0346,
+      "troughPrice": 0.03421153,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.2898550724637563,
+      "minProfitPct": -0.8361449275362489,
+      "key": "USDT-M:IRUSDT:long",
+      "lastProfitPct": -0.8361449275362489,
+      "lastSeenTs": 1775050261065,
+      "lastObservedPnlUsdt": -0.0750022,
+      "lastObservedPnlTs": 1775050261065,
+      "entryPrice": 0.0345,
+      "lastMarkPrice": 0.03421153,
+      "sl": {
+        "triggerPrice": 0.03424
+      },
+      "tp": {
+        "callbackRatio": 1.08
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050261071,
+        "clientOid": "mcl_defaul_irusdt_l_mng33f4i"
+      }
+    },
+    "USDT-M:LYNUSDT:long": {
+      "openedAtTs": 1775048560106,
+      "peakPrice": 0.04357779,
+      "troughPrice": 0.04299865,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 1.2730420636765034,
+      "minProfitPct": -0.07285614687427246,
+      "key": "USDT-M:LYNUSDT:long",
+      "lastProfitPct": 1.2730420636765034,
+      "lastSeenTs": 1775048930417,
+      "lastObservedPnlUsdt": 0.13968645,
+      "lastObservedPnlTs": 1775048930417,
+      "entryPrice": 0.04303,
+      "lastMarkPrice": 0.04357779,
+      "sl": {
+        "triggerPrice": 0.05164
+      },
+      "tp": {
+        "callbackRatio": 1.25
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775048931324,
+        "clientOid": "mcl_defaul_lynusdt_l_mng2ax31"
+      }
+    },
+    "USDT-M:龙虾USDT:long": {
+      "openedAtTs": 1775048580119,
+      "peakPrice": 0.0077563,
+      "troughPrice": 0.007644,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.08129032258064364,
+      "minProfitPct": -1.3677419354838734,
+      "key": "USDT-M:龙虾USDT:long",
+      "lastProfitPct": -1.3677419354838734,
+      "lastSeenTs": 1775049530750,
+      "lastObservedPnlUsdt": -0.150414,
+      "lastObservedPnlTs": 1775049530750,
+      "entryPrice": 0.00775,
+      "lastMarkPrice": 0.007644,
+      "sl": {
+        "triggerPrice": 0.007651
+      },
+      "tp": {
+        "callbackRatio": 1.39
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775049530751,
+        "clientOid": "mcl_defaul_usdt_l_mng2nrlx"
+      }
+    },
+    "USDT-M:STOUSDT:long": {
+      "openedAtTs": 1775048890366,
+      "peakPrice": 0.35325907,
+      "troughPrice": 0.32156971,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 8.030296636085625,
+      "minProfitPct": -1.6606391437308883,
+      "key": "USDT-M:STOUSDT:long",
+      "lastProfitPct": 8.030296636085625,
+      "lastSeenTs": 1775050071020,
+      "lastObservedPnlUsdt": 1.18165815,
+      "lastObservedPnlTs": 1775050071020,
+      "entryPrice": 0.327,
+      "lastMarkPrice": 0.35325907,
+      "sl": {
+        "triggerPrice": 0.3924
+      },
+      "tp": {
+        "callbackRatio": 4
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050071026,
+        "clientOid": "mcl_defaul_stousdt_l_mng2zcpf"
+      }
+    },
+    "USDT-M:BLUAIUSDT:long": {
+      "openedAtTs": 1775049470696,
+      "peakPrice": 0.00646037,
+      "troughPrice": 0.0063788,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.8329951615420575,
+      "minProfitPct": -0.44014359294522853,
+      "key": "USDT-M:BLUAIUSDT:long",
+      "lastProfitPct": -0.14265646948650482,
+      "lastSeenTs": 1775050601228,
+      "lastObservedPnlUsdt": -0.02139674,
+      "lastObservedPnlTs": 1775050601228,
+      "entryPrice": 0.006407,
+      "lastMarkPrice": 0.00639786,
+      "sl": {
+        "triggerPrice": 0.006407
+      },
+      "tp": {
+        "callbackRatio": 0.91
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050601230,
+        "clientOid": "mcl_defaul_bluaiusdt_l_mng3aplc"
+      }
+    },
+    "USDT-M:KERNELUSDT:long": {
+      "openedAtTs": 1775049470697,
+      "peakPrice": 0.12034916,
+      "troughPrice": 0.11837091,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0,
+      "minProfitPct": -1.7668796680497927,
+      "key": "USDT-M:KERNELUSDT:long",
+      "lastProfitPct": -1.7668796680497927,
+      "lastSeenTs": 1775049590795,
+      "lastObservedPnlUsdt": -0.17458538,
+      "lastObservedPnlTs": 1775049590795,
+      "entryPrice": 0.1205,
+      "lastMarkPrice": 0.11837091,
+      "sl": {
+        "triggerPrice": 0.11877
+      },
+      "tp": {
+        "callbackRatio": 1.35
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775049592847,
+        "clientOid": "mcl_defaul_kernelusdt_l_mng2p3qv"
+      }
+    },
+    "USDT-M:STABLEUSDT:long": {
+      "openedAtTs": 1775049530750,
+      "peakPrice": 0.029065,
+      "troughPrice": 0.02850903,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.22413793103447957,
+      "minProfitPct": -1.6930000000000012,
+      "key": "USDT-M:STABLEUSDT:long",
+      "lastProfitPct": -1.6930000000000012,
+      "lastSeenTs": 1775050281077,
+      "lastObservedPnlUsdt": -0.25383149,
+      "lastObservedPnlTs": 1775050281077,
+      "entryPrice": 0.029,
+      "lastMarkPrice": 0.02850903,
+      "sl": {
+        "triggerPrice": 0.02856
+      },
+      "tp": {
+        "callbackRatio": 1.78
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050281085,
+        "clientOid": "mcl_defaul_stableusdt_l_mng33uke"
+      }
+    },
+    "USDT-M:KGENUSDT:long": {
+      "openedAtTs": 1775049630828,
+      "peakPrice": 0.1665,
+      "troughPrice": 0.16460161,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0,
+      "minProfitPct": -1.140174174174174,
+      "key": "USDT-M:KGENUSDT:long",
+      "lastProfitPct": -1.140174174174174,
+      "lastSeenTs": 1775049820923,
+      "lastObservedPnlUsdt": -0.1708551,
+      "lastObservedPnlTs": 1775049820923,
+      "entryPrice": 0.1665,
+      "lastMarkPrice": 0.16460161,
+      "sl": {
+        "triggerPrice": 0.16477
+      },
+      "tp": {
+        "callbackRatio": 1.06
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775049820925,
+        "clientOid": "mcl_defaul_kgenusdt_l_mng2tzi7"
+      }
+    },
+    "USDT-M:KITEUSDT:long": {
+      "openedAtTs": 1775049870963,
+      "peakPrice": 0.15735,
+      "troughPrice": 0.15502,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0,
+      "minProfitPct": -1.4807753415951692,
+      "key": "USDT-M:KITEUSDT:long",
+      "lastProfitPct": -1.4807753415951692,
+      "lastSeenTs": 1775050471156,
+      "lastObservedPnlUsdt": -0.22135,
+      "lastObservedPnlTs": 1775050471156,
+      "entryPrice": 0.15735,
+      "lastMarkPrice": 0.15502,
+      "sl": {
+        "triggerPrice": 0.15507
+      },
+      "tp": {
+        "callbackRatio": 1.48
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050472362,
+        "clientOid": "mcl_defaul_kiteusdt_l_mng37ydz"
+      }
+    },
+    "USDT-M:APEUSDT:long": {
+      "openedAtTs": 1775049921018,
+      "peakPrice": 0.0922,
+      "troughPrice": 0.0914,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.21739130434783233,
+      "minProfitPct": -0.6521739130434818,
+      "key": "USDT-M:APEUSDT:long",
+      "lastProfitPct": -0.6521739130434818,
+      "lastSeenTs": 1775050231074,
+      "lastObservedPnlUsdt": -0.0714,
+      "lastObservedPnlTs": 1775050231074,
+      "entryPrice": 0.092,
+      "lastMarkPrice": 0.0914,
+      "sl": {
+        "triggerPrice": 0.0915
+      },
+      "tp": {
+        "callbackRatio": 0.83
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050231075,
+        "clientOid": "mcl_defaul_apeusdt_l_mng32rzd"
+      }
+    },
+    "USDT-M:SIRENUSDT:long": {
+      "openedAtTs": 1775050191076,
+      "peakPrice": 0.27745855,
+      "troughPrice": 0.26120133,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 2.7624259259259287,
+      "minProfitPct": -3.2587666666666695,
+      "key": "USDT-M:SIRENUSDT:long",
+      "lastProfitPct": 0.07311822985843754,
+      "lastSeenTs": 1775052937930,
+      "lastObservedPnlUsdt": 0.03636486,
+      "lastObservedPnlTs": 1775052937930,
+      "entryPrice": 0.2673815053763,
+      "lastMarkPrice": 0.26757701,
+      "sl": {
+        "triggerPrice": 0.26847
+      },
+      "tp": {
+        "callbackRatio": 3.46
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775052938833,
+        "clientOid": "mcl_defaul_sirenusdt_l_mng4otz1"
+      }
+    },
+    "USDT-M:ONUSDT:short": {
+      "openedAtTs": 1775050301093,
+      "peakPrice": 0.0749,
+      "troughPrice": 0.07394,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.2082234185733544,
+      "minProfitPct": -0.9133081387501556,
+      "key": "USDT-M:ONUSDT:short",
+      "lastProfitPct": -0.9133081387501556,
+      "lastSeenTs": 1775050871378,
+      "lastObservedPnlUsdt": -0.1015005,
+      "lastObservedPnlTs": 1775050871378,
+      "entryPrice": 0.07409,
+      "lastMarkPrice": 0.07476667,
+      "sl": {
+        "triggerPrice": 0.07468
+      },
+      "tp": {
+        "callbackRatio": 1
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050871679,
+        "clientOid": "mcl_defaul_onusdt_s_mng3gii1"
+      }
+    },
+    "USDT-M:NOMUSDT:long": {
+      "openedAtTs": 1775050331111,
+      "peakPrice": 0.00777817,
+      "troughPrice": 0.00700001,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 3.0903909874088855,
+      "minProfitPct": -1.8952948972829675,
+      "key": "USDT-M:NOMUSDT:long",
+      "lastProfitPct": 0.7195683453237484,
+      "lastSeenTs": 1775051531905,
+      "lastObservedPnlUsdt": 0.07911582,
+      "lastObservedPnlTs": 1775051531905,
+      "entryPrice": 0.00695,
+      "lastMarkPrice": 0.00700001,
+      "sl": {
+        "triggerPrice": 0.009054
+      },
+      "tp": {
+        "callbackRatio": 3.14
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051532790,
+        "clientOid": "mcl_defaul_nomusdt_l_mng3uom9"
+      }
+    },
+    "USDT-M:ARIAUSDT:long": {
+      "openedAtTs": 1775050391108,
+      "peakPrice": 0.4192445,
+      "troughPrice": 0.40417322,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.7616685585784883,
+      "minProfitPct": -2.8605788891841772,
+      "key": "USDT-M:ARIAUSDT:long",
+      "lastProfitPct": -2.8605788891841772,
+      "lastSeenTs": 1775051081534,
+      "lastObservedPnlUsdt": -0.61891232,
+      "lastObservedPnlTs": 1775051081534,
+      "entryPrice": 0.4160753846154,
+      "lastMarkPrice": 0.40417322,
+      "sl": {
+        "triggerPrice": 0.40501
+      },
+      "tp": {
+        "callbackRatio": 3.53
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051083326,
+        "clientOid": "mcl_defaul_ariausdt_l_mng3l1kz"
+      }
+    },
+    "USDT-M:USUSDT:long": {
+      "openedAtTs": 1775050421190,
+      "peakPrice": 0.00478963,
+      "troughPrice": 0.00463363,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 1.0470464135020947,
+      "minProfitPct": 0,
+      "key": "USDT-M:USUSDT:long",
+      "lastProfitPct": 0.2950216450216389,
+      "lastSeenTs": 1775051261664,
+      "lastObservedPnlUsdt": 0.05900427,
+      "lastObservedPnlTs": 1775051261664,
+      "entryPrice": 0.00462,
+      "lastMarkPrice": 0.00463363,
+      "sl": {
+        "triggerPrice": 0.005688
+      },
+      "tp": {
+        "callbackRatio": 1.1
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051263130,
+        "clientOid": "mcl_defaul_ususdt_l_mng3owjf"
+      }
+    },
+    "USDT-M:BASEDUSDT:short": {
+      "openedAtTs": 1775050561170,
+      "peakPrice": 0.0869,
+      "troughPrice": 0.08416606,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 2.472699884125146,
+      "minProfitPct": -0.6952491309385901,
+      "key": "USDT-M:BASEDUSDT:short",
+      "lastProfitPct": 2.472699884125146,
+      "lastSeenTs": 1775052251060,
+      "lastObservedPnlUsdt": 0.24967098,
+      "lastObservedPnlTs": 1775052251060,
+      "entryPrice": 0.0863,
+      "lastMarkPrice": 0.08416606,
+      "sl": {
+        "triggerPrice": 0.069
+      },
+      "tp": {
+        "callbackRatio": 2.37
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775052251990,
+        "clientOid": "mcl_defaul_basedusdt_s_mng4a3br"
+      }
+    },
+    "USDT-M:INXUSDT:long": {
+      "openedAtTs": 1775050611214,
+      "peakPrice": 0.01259763,
+      "troughPrice": 0.01245751,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.7810399999999967,
+      "minProfitPct": -0.33992000000000744,
+      "key": "USDT-M:INXUSDT:long",
+      "lastProfitPct": 0.11951807228915744,
+      "lastSeenTs": 1775052040949,
+      "lastObservedPnlUsdt": 0.01791552,
+      "lastObservedPnlTs": 1775052040949,
+      "entryPrice": 0.01245,
+      "lastMarkPrice": 0.01246488,
+      "sl": {
+        "triggerPrice": 0.015
+      },
+      "tp": {
+        "callbackRatio": 0.81
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775052041848,
+        "clientOid": "mcl_defaul_inxusdt_l_mng45lut"
+      }
+    },
+    "USDT-M:YBUSDT:short": {
+      "openedAtTs": 1775050801325,
+      "peakPrice": 0.10384319,
+      "troughPrice": 0.1034,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.38535645472061425,
+      "minProfitPct": -0.041608863198457136,
+      "key": "USDT-M:YBUSDT:short",
+      "lastProfitPct": 0.38535645472061425,
+      "lastSeenTs": 1775050991485,
+      "lastObservedPnlUsdt": 0.0388,
+      "lastObservedPnlTs": 1775050991485,
+      "entryPrice": 0.1038,
+      "lastMarkPrice": 0.1034,
+      "sl": {
+        "triggerPrice": 0.083
+      },
+      "tp": {
+        "callbackRatio": 0.37
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050992094,
+        "clientOid": "mcl_defaul_ybusdt_s_mng3j36p"
+      }
+    },
+    "USDT-M:METUSDT:short": {
+      "openedAtTs": 1775050811350,
+      "peakPrice": 0.1305,
+      "troughPrice": 0.13,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.3067484662576562,
+      "minProfitPct": -0.07668711656443003,
+      "key": "USDT-M:METUSDT:short",
+      "lastProfitPct": 0.3067484662576562,
+      "lastSeenTs": 1775050951486,
+      "lastObservedPnlUsdt": 0.046,
+      "lastObservedPnlTs": 1775050951486,
+      "entryPrice": 0.1304,
+      "lastMarkPrice": 0.13,
+      "sl": {
+        "triggerPrice": 0.1043
+      },
+      "tp": {
+        "callbackRatio": 0.27
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050951489,
+        "clientOid": "mcl_defaul_metusdt_s_mng3i82u"
+      }
+    },
+    "USDT-M:4USDT:long": {
+      "openedAtTs": 1775050841506,
+      "peakPrice": 0.012063,
+      "troughPrice": 0.01195208,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.5250000000000046,
+      "minProfitPct": -0.39933333333333254,
+      "key": "USDT-M:4USDT:long",
+      "lastProfitPct": -0.39933333333333254,
+      "lastSeenTs": 1775052849110,
+      "lastObservedPnlUsdt": -0.07983472,
+      "lastObservedPnlTs": 1775052849110,
+      "entryPrice": 0.012,
+      "lastMarkPrice": 0.01195208,
+      "sl": {
+        "triggerPrice": 0.011956
+      },
+      "tp": {
+        "callbackRatio": 0.9
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775052849116,
+        "clientOid": "mcl_defaul_4usdt_l_mng4mw2l"
+      }
+    },
+    "USDT-M:RECALLUSDT:short": {
+      "openedAtTs": 1775050861373,
+      "peakPrice": 0.03859343,
+      "troughPrice": 0.03805786,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 1.2253828185829299,
+      "minProfitPct": -0.1646249675577375,
+      "key": "USDT-M:RECALLUSDT:short",
+      "lastProfitPct": 1.2253828185829299,
+      "lastSeenTs": 1775051081533,
+      "lastObservedPnlUsdt": 0.1841346,
+      "lastObservedPnlTs": 1775051081533,
+      "entryPrice": 0.03853,
+      "lastMarkPrice": 0.03805786,
+      "sl": {
+        "triggerPrice": 0.03082
+      },
+      "tp": {
+        "callbackRatio": 1.13
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051081829,
+        "clientOid": "mcl_defaul_recallusdt_s_mng3l0ni"
+      }
+    },
+    "USDT-M:ENSOUSDT:long": {
+      "openedAtTs": 1775050861373,
+      "peakPrice": 1.02487085,
+      "troughPrice": 1.01853763,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.47753431372549937,
+      "minProfitPct": -0.1433696078431418,
+      "key": "USDT-M:ENSOUSDT:long",
+      "lastProfitPct": 0.47753431372549937,
+      "lastSeenTs": 1775051362561,
+      "lastObservedPnlUsdt": 0.05211809,
+      "lastObservedPnlTs": 1775051362561,
+      "entryPrice": 1.02,
+      "lastMarkPrice": 1.02487085,
+      "sl": {
+        "triggerPrice": 1.224
+      },
+      "tp": {
+        "callbackRatio": 0.47
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051365160,
+        "clientOid": "mcl_defaul_ensousdt_l_mng3r3bu"
+      }
+    },
+    "USDT-M:ZBTUSDT:long": {
+      "openedAtTs": 1775050871378,
+      "peakPrice": 0.09892836,
+      "troughPrice": 0.09704469,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0,
+      "minProfitPct": -1.9453470748711725,
+      "key": "USDT-M:ZBTUSDT:long",
+      "lastProfitPct": -1.9453470748711725,
+      "lastSeenTs": 1775050991485,
+      "lastObservedPnlUsdt": -0.29072181,
+      "lastObservedPnlTs": 1775050991485,
+      "entryPrice": 0.09897,
+      "lastMarkPrice": 0.09704469,
+      "sl": {
+        "triggerPrice": 0.09729
+      },
+      "tp": {
+        "callbackRatio": 1.7
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775050991494,
+        "clientOid": "mcl_defaul_zbtusdt_l_mng3j2y9"
+      }
+    },
+    "USDT-M:BOBUSDT:short": {
+      "openedAtTs": 1775050891418,
+      "peakPrice": 0.005205,
+      "troughPrice": 0.00518194,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.32814002692824196,
+      "minProfitPct": -0.11540680900174642,
+      "key": "USDT-M:BOBUSDT:short",
+      "lastProfitPct": -0.05770340450087321,
+      "lastSeenTs": 1775051511932,
+      "lastObservedPnlUsdt": -0.011649,
+      "lastObservedPnlTs": 1775051511932,
+      "entryPrice": 0.005199,
+      "lastMarkPrice": 0.005202,
+      "sl": {
+        "triggerPrice": 0.005199
+      },
+      "tp": {
+        "callbackRatio": 0.38
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051512858,
+        "clientOid": "mcl_defaul_bobusdt_s_mng3u98n"
+      }
+    },
+    "USDT-M:BANANAS31USDT:long": {
+      "openedAtTs": 1775050901435,
+      "peakPrice": 0.01353854,
+      "troughPrice": 0.01338985,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.2854814814814823,
+      "minProfitPct": -0.8159259259259246,
+      "key": "USDT-M:BANANAS31USDT:long",
+      "lastProfitPct": -0.06716417910448004,
+      "lastSeenTs": 1775053795627,
+      "lastObservedPnlUsdt": -0.013428,
+      "lastObservedPnlTs": 1775053795627,
+      "entryPrice": 0.0134,
+      "lastMarkPrice": 0.013391,
+      "sl": {
+        "triggerPrice": 0.013391
+      },
+      "tp": {
+        "callbackRatio": 1.53
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775053795937,
+        "clientOid": "mcl_defaul_bananas31u_l_mng576n6"
+      }
+    },
+    "USDT-M:SPORTFUNUSDT:short": {
+      "openedAtTs": 1775050942437,
+      "peakPrice": 0.0318386,
+      "troughPrice": 0.03172,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.15738117721121003,
+      "minProfitPct": -0.21592697513378029,
+      "key": "USDT-M:SPORTFUNUSDT:short",
+      "lastProfitPct": -0.21592697513378029,
+      "lastSeenTs": 1775051211644,
+      "lastObservedPnlUsdt": -0.0326536,
+      "lastObservedPnlTs": 1775051211644,
+      "entryPrice": 0.03177,
+      "lastMarkPrice": 0.0318386,
+      "sl": {
+        "triggerPrice": 0.03182
+      },
+      "tp": {
+        "callbackRatio": 0.32
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051213150,
+        "clientOid": "mcl_defaul_sportfunus_s_mng3ntr3"
+      }
+    },
+    "USDT-M:XRPUSDT:long": {
+      "openedAtTs": 1775050951486,
+      "peakPrice": 1.3503434,
+      "troughPrice": 1.34568114,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.09958487768718352,
+      "minProfitPct": -0.2460237212750211,
+      "key": "USDT-M:XRPUSDT:long",
+      "lastProfitPct": -0.14825796886582665,
+      "lastSeenTs": 1775051741638,
+      "lastObservedPnlUsdt": -0.0222,
+      "lastObservedPnlTs": 1775051741638,
+      "entryPrice": 1.349,
+      "lastMarkPrice": 1.347,
+      "sl": {
+        "triggerPrice": 1.347
+      },
+      "tp": {
+        "callbackRatio": 0.29
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051742136,
+        "clientOid": "mcl_defaul_xrpusdt_l_mng3z5x5"
+      }
+    },
+    "USDT-M:MONUSDT:long": {
+      "openedAtTs": 1775050961451,
+      "peakPrice": 0.02429,
+      "troughPrice": 0.02417,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0,
+      "minProfitPct": -0.5349794238683053,
+      "key": "USDT-M:MONUSDT:long",
+      "lastProfitPct": -0.5349794238683053,
+      "lastSeenTs": 1775051171652,
+      "lastObservedPnlUsdt": -0.05343,
+      "lastObservedPnlTs": 1775051171652,
+      "entryPrice": 0.0243,
+      "lastMarkPrice": 0.02417,
+      "sl": {
+        "triggerPrice": 0.02418
+      },
+      "tp": {
+        "callbackRatio": 0.48
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051171654,
+        "clientOid": "mcl_defaul_monusdt_l_mng3mxqj"
+      }
+    },
+    "USDT-M:FIGHTUSDT:short": {
+      "openedAtTs": 1775050961451,
+      "peakPrice": 0.00245045,
+      "troughPrice": 0.002418,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.04118997889163234,
+      "minProfitPct": -1.3002754409532604,
+      "key": "USDT-M:FIGHTUSDT:short",
+      "lastProfitPct": -1.3002754409532604,
+      "lastSeenTs": 1775051581566,
+      "lastObservedPnlUsdt": -0.07830394,
+      "lastObservedPnlTs": 1775051581566,
+      "entryPrice": 0.0024189963841,
+      "lastMarkPrice": 0.00245045,
+      "sl": {
+        "triggerPrice": 0.002445
+      },
+      "tp": {
+        "callbackRatio": 1.13
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051583970,
+        "clientOid": "mcl_defaul_fightusdt_s_mng3vs3w"
+      }
+    },
+    "USDT-M:TRUSTUSDT:long": {
+      "openedAtTs": 1775050991485,
+      "peakPrice": 0.06645009,
+      "troughPrice": 0.06619533,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.07543674698795577,
+      "minProfitPct": -0.30823795180723496,
+      "key": "USDT-M:TRUSTUSDT:long",
+      "lastProfitPct": -0.30823795180723496,
+      "lastSeenTs": 1775051721615,
+      "lastObservedPnlUsdt": -0.04605075,
+      "lastObservedPnlTs": 1775051721615,
+      "entryPrice": 0.0664,
+      "lastMarkPrice": 0.06619533,
+      "sl": {
+        "triggerPrice": 0.06622
+      },
+      "tp": {
+        "callbackRatio": 0.46
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051722502,
+        "clientOid": "mcl_defaul_trustusdt_l_mng3yqrv"
+      }
+    },
+    "USDT-M:币安人生USDT:long": {
+      "openedAtTs": 1775051001459,
+      "peakPrice": 0.04681094,
+      "troughPrice": 0.0464,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.6686881720430163,
+      "minProfitPct": -0.21505376344086638,
+      "key": "USDT-M:币安人生USDT:long",
+      "lastProfitPct": -0.21505376344086638,
+      "lastSeenTs": 1775051581566,
+      "lastObservedPnlUsdt": -0.043,
+      "lastObservedPnlTs": 1775051581566,
+      "entryPrice": 0.0465,
+      "lastMarkPrice": 0.0464,
+      "sl": {
+        "triggerPrice": 0.04641
+      },
+      "tp": {
+        "callbackRatio": 0.93
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051581866,
+        "clientOid": "mcl_defaul_usdt_l_mng3vqhe"
+      }
+    },
+    "USDT-M:SENTUSDT:long": {
+      "openedAtTs": 1775051001460,
+      "peakPrice": 0.0175345,
+      "troughPrice": 0.01744395,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.197142857142856,
+      "minProfitPct": -0.3202857142857253,
+      "key": "USDT-M:SENTUSDT:long",
+      "lastProfitPct": -0.3202857142857253,
+      "lastSeenTs": 1775051171652,
+      "lastObservedPnlUsdt": -0.03200455,
+      "lastObservedPnlTs": 1775051171652,
+      "entryPrice": 0.0175,
+      "lastMarkPrice": 0.01744395,
+      "sl": {
+        "triggerPrice": 0.01745
+      },
+      "tp": {
+        "callbackRatio": 0.53
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051172844,
+        "clientOid": "mcl_defaul_sentusdt_l_mng3mynl"
+      }
+    },
+    "USDT-M:KOMAUSDT:short": {
+      "openedAtTs": 1775051161599,
+      "peakPrice": 0.00629277,
+      "troughPrice": 0.00625517,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.12501995848635375,
+      "minProfitPct": -0.47533131087337177,
+      "key": "USDT-M:KOMAUSDT:short",
+      "lastProfitPct": -0.47533131087337177,
+      "lastSeenTs": 1775052100991,
+      "lastObservedPnlUsdt": -0.047632,
+      "lastObservedPnlTs": 1775052100991,
+      "entryPrice": 0.006263,
+      "lastMarkPrice": 0.00629277,
+      "sl": {
+        "triggerPrice": 0.006292
+      },
+      "tp": {
+        "callbackRatio": 0.61
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775052100992,
+        "clientOid": "mcl_defaul_komausdt_s_mng46v1s"
+      }
+    },
+    "USDT-M:NEWTUSDT:short": {
+      "openedAtTs": 1775051211644,
+      "peakPrice": 0.06875,
+      "troughPrice": 0.06858171,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.11402563355664835,
+      "minProfitPct": -0.13108068744539286,
+      "key": "USDT-M:NEWTUSDT:short",
+      "lastProfitPct": -0.13108068744539286,
+      "lastSeenTs": 1775051521880,
+      "lastObservedPnlUsdt": -0.02628,
+      "lastObservedPnlTs": 1775051521880,
+      "entryPrice": 0.06866,
+      "lastMarkPrice": 0.06875,
+      "sl": {
+        "triggerPrice": 0.06875
+      },
+      "tp": {
+        "callbackRatio": 0.25
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051523345,
+        "clientOid": "mcl_defaul_newtusdt_s_mng3uh3q"
+      }
+    },
+    "USDT-M:QUSDT:short": {
+      "openedAtTs": 1775051231630,
+      "peakPrice": 0.008491,
+      "troughPrice": 0.008435,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.600989865661097,
+      "minProfitPct": -0.05892057506481022,
+      "key": "USDT-M:QUSDT:short",
+      "lastProfitPct": 0.600989865661097,
+      "lastSeenTs": 1775051631565,
+      "lastObservedPnlUsdt": 0.120309,
+      "lastObservedPnlTs": 1775051631565,
+      "entryPrice": 0.008486,
+      "lastMarkPrice": 0.008435,
+      "sl": {
+        "triggerPrice": 0.006788
+      },
+      "tp": {
+        "callbackRatio": 0.6
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051632185,
+        "clientOid": "mcl_defaul_qusdt_s_mng3wtb9"
+      }
+    },
+    "USDT-M:SENTUSDT:short": {
+      "openedAtTs": 1775051241665,
+      "peakPrice": 0.01748196,
+      "troughPrice": 0.01737481,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.6017734553775633,
+      "minProfitPct": -0.011212814645321726,
+      "key": "USDT-M:SENTUSDT:short",
+      "lastProfitPct": 0.6017734553775633,
+      "lastSeenTs": 1775051581566,
+      "lastObservedPnlUsdt": 0.09119973,
+      "lastObservedPnlTs": 1775051581566,
+      "entryPrice": 0.01748,
+      "lastMarkPrice": 0.01737481,
+      "sl": {
+        "triggerPrice": 0.01398
+      },
+      "tp": {
+        "callbackRatio": 0.59
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051583066,
+        "clientOid": "mcl_defaul_sentusdt_s_mng3vres"
+      }
+    },
+    "USDT-M:PRLUSDT:short": {
+      "openedAtTs": 1775051261664,
+      "peakPrice": 0.15010358,
+      "troughPrice": 0.14422352,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.809133425034393,
+      "minProfitPct": -3.2349243466299757,
+      "key": "USDT-M:PRLUSDT:short",
+      "lastProfitPct": -3.2349243466299757,
+      "lastSeenTs": 1775054435629,
+      "lastObservedPnlUsdt": -0.81842292,
+      "lastObservedPnlTs": 1775054435629,
+      "entryPrice": 0.1454,
+      "lastMarkPrice": 0.15010358,
+      "sl": {
+        "triggerPrice": 0.1499
+      },
+      "tp": {
+        "callbackRatio": 3.88
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775054436235,
+        "clientOid": "mcl_defaul_prlusdt_s_mng5kwxk"
+      }
+    },
+    "USDT-M:MSTRUSDT:short": {
+      "openedAtTs": 1775051291706,
+      "peakPrice": 122.87,
+      "troughPrice": 122.38,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "profit_lock",
+      "maxProfitPct": 0.3825803825803817,
+      "minProfitPct": -0.01628001628002461,
+      "key": "USDT-M:MSTRUSDT:short",
+      "lastProfitPct": 0.3825803825803817,
+      "lastSeenTs": 1775051331779,
+      "lastObservedPnlUsdt": 0.0564,
+      "lastObservedPnlTs": 1775051331779,
+      "entryPrice": 122.85,
+      "lastMarkPrice": 122.38,
+      "sl": {
+        "triggerPrice": 79.85
+      },
+      "tp": {
+        "callbackRatio": 0.25
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051332079,
+        "clientOid": "mcl_defaul_mstrusdt_s_mng3qdqy"
+      }
+    },
+    "USDT-M:REZUSDT:long": {
+      "openedAtTs": 1775051311771,
+      "peakPrice": 0.00334367,
+      "troughPrice": 0.003328,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.7129518072289138,
+      "minProfitPct": 0,
+      "key": "USDT-M:REZUSDT:long",
+      "lastProfitPct": 0.7129518072289138,
+      "lastSeenTs": 1775051481849,
+      "lastObservedPnlUsdt": 0.14258808,
+      "lastObservedPnlTs": 1775051481849,
+      "entryPrice": 0.00332,
+      "lastMarkPrice": 0.00334367,
+      "sl": {
+        "triggerPrice": 0.003984
+      },
+      "tp": {
+        "callbackRatio": 0.6
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051481853,
+        "clientOid": "mcl_defaul_rezusdt_l_mng3tl34"
+      }
+    },
+    "USDT-M:PLTRUSDT:short": {
+      "openedAtTs": 1775051311772,
+      "peakPrice": 145.03383009,
+      "troughPrice": 144.59064124,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.04138164748825435,
+      "minProfitPct": -0.2650043311291806,
+      "key": "USDT-M:PLTRUSDT:short",
+      "lastProfitPct": -0.2650043311291806,
+      "lastSeenTs": 1775051421774,
+      "lastObservedPnlUsdt": -0.07666601,
+      "lastObservedPnlTs": 1775051421774,
+      "entryPrice": 144.6505,
+      "lastMarkPrice": 145.03383009,
+      "sl": {
+        "triggerPrice": 144.95
+      },
+      "tp": {
+        "callbackRatio": 0.25
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051423220,
+        "clientOid": "mcl_defaul_pltrusdt_s_mng3sbue"
+      }
+    },
+    "USDT-M:PIEVERSEUSDT:long": {
+      "openedAtTs": 1775051321741,
+      "peakPrice": 0.53364284,
+      "troughPrice": 0.5307,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.49770998116759396,
+      "minProfitPct": -0.05649717514125762,
+      "key": "USDT-M:PIEVERSEUSDT:long",
+      "lastProfitPct": 0.49770998116759396,
+      "lastSeenTs": 1775052251059,
+      "lastObservedPnlUsdt": 0.09778508,
+      "lastObservedPnlTs": 1775052251059,
+      "entryPrice": 0.531,
+      "lastMarkPrice": 0.53364284,
+      "sl": {
+        "triggerPrice": 0.6372
+      },
+      "tp": {
+        "callbackRatio": 0.49
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775052251060,
+        "clientOid": "mcl_defaul_pieverseus_l_mng4a2ly"
+      }
+    },
+    "USDT-M:PAYPUSDT:short": {
+      "openedAtTs": 1775051331779,
+      "peakPrice": 20.57948295,
+      "troughPrice": 20.47967742,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.3422023357664191,
+      "minProfitPct": -0.1434693430656859,
+      "key": "USDT-M:PAYPUSDT:short",
+      "lastProfitPct": 0,
+      "lastSeenTs": 1775051461828,
+      "lastObservedPnlUsdt": 0,
+      "lastObservedPnlTs": 1775051461828,
+      "entryPrice": 20.55,
+      "lastMarkPrice": 20.55,
+      "sl": {
+        "triggerPrice": 20.55
+      },
+      "tp": {
+        "callbackRatio": 0.35
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051463305,
+        "clientOid": "mcl_defaul_paypusdt_s_mng3t6ry"
+      }
+    },
+    "USDT-M:DRIFTUSDT:long": {
+      "openedAtTs": 1775051341760,
+      "peakPrice": 0.07128262,
+      "troughPrice": 0.0705659,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.11603932584270431,
+      "minProfitPct": -0.8905898876404474,
+      "key": "USDT-M:DRIFTUSDT:long",
+      "lastProfitPct": -0.8905898876404474,
+      "lastSeenTs": 1775051531905,
+      "lastObservedPnlUsdt": -0.177548,
+      "lastObservedPnlTs": 1775051531905,
+      "entryPrice": 0.0712,
+      "lastMarkPrice": 0.0705659,
+      "sl": {
+        "triggerPrice": 0.07072
+      },
+      "tp": {
+        "callbackRatio": 0.81
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051531912,
+        "clientOid": "mcl_defaul_driftusdt_l_mng3unpl"
+      }
+    },
+    "USDT-M:COMPUSDT:long": {
+      "openedAtTs": 1775051411846,
+      "peakPrice": 16.8129333,
+      "troughPrice": 16.75,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "profit_lock",
+      "maxProfitPct": 0.37572119402985654,
+      "minProfitPct": 0,
+      "key": "USDT-M:COMPUSDT:long",
+      "lastProfitPct": 0.37572119402985654,
+      "lastSeenTs": 1775051471901,
+      "lastObservedPnlUsdt": 0.03757118,
+      "lastObservedPnlTs": 1775051471901,
+      "entryPrice": 16.75,
+      "lastMarkPrice": 16.8129333,
+      "sl": {
+        "triggerPrice": 22.62
+      },
+      "tp": {
+        "callbackRatio": 0.25
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775051472504,
+        "clientOid": "mcl_defaul_compusdt_l_mng3te3r"
+      }
+    },
+    "USDT-M:XAUTUSDT:long": {
+      "openedAtTs": 1775052050961,
+      "peakPrice": 4713.80237775,
+      "troughPrice": 4697.4,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.2936676117021326,
+      "minProfitPct": -0.05531914893617796,
+      "key": "USDT-M:XAUTUSDT:long",
+      "lastProfitPct": 0.2936676117021326,
+      "lastSeenTs": 1775052310751,
+      "lastObservedPnlUsdt": 0.08281426,
+      "lastObservedPnlTs": 1775052310751,
+      "entryPrice": 4700,
+      "lastMarkPrice": 4713.80237775,
+      "sl": {
+        "triggerPrice": 5640
+      },
+      "tp": {
+        "callbackRatio": 0.29
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775052311058,
+        "clientOid": "mcl_defaul_xautusdt_l_mng4bd4n"
+      }
+    },
+    "USDT-M:INITUSDT:long": {
+      "openedAtTs": 1775052141004,
+      "peakPrice": 0.07741,
+      "troughPrice": 0.07694,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.14230271668824432,
+      "minProfitPct": -0.46571798188874414,
+      "key": "USDT-M:INITUSDT:long",
+      "lastProfitPct": -0.41890038809831026,
+      "lastSeenTs": 1775054671579,
+      "lastObservedPnlUsdt": -0.06281914,
+      "lastObservedPnlTs": 1775054671579,
+      "entryPrice": 0.0773,
+      "lastMarkPrice": 0.07697619,
+      "sl": {
+        "triggerPrice": 0.07699
+      },
+      "tp": {
+        "callbackRatio": 0.55
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775054672190,
+        "clientOid": "mcl_defaul_initusdt_l_mng5pyzz"
+      }
+    },
+    "USDT-M:YGGUSDT:long": {
+      "openedAtTs": 1775052590149,
+      "peakPrice": 0.03536655,
+      "troughPrice": 0.03521,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.4731534090908934,
+      "minProfitPct": 0,
+      "key": "USDT-M:YGGUSDT:long",
+      "lastProfitPct": 0.4731534090908934,
+      "lastSeenTs": 1775052927915,
+      "lastObservedPnlUsdt": 0.1419006,
+      "lastObservedPnlTs": 1775052927915,
+      "entryPrice": 0.0352,
+      "lastMarkPrice": 0.03536655,
+      "sl": {
+        "triggerPrice": 0.04224
+      },
+      "tp": {
+        "callbackRatio": 0.47
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775052927925,
+        "clientOid": "mcl_defaul_yggusdt_l_mng4ol42"
+      }
+    },
+    "USDT-M:EULUSDT:long": {
+      "openedAtTs": 1775052759432,
+      "peakPrice": 0.94533831,
+      "troughPrice": 0.92414112,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 1.6492806451612867,
+      "minProfitPct": -0.6299870967741946,
+      "key": "USDT-M:EULUSDT:long",
+      "lastProfitPct": 1.6492806451612867,
+      "lastSeenTs": 1775054809622,
+      "lastObservedPnlUsdt": 0.24694679,
+      "lastObservedPnlTs": 1775054809622,
+      "entryPrice": 0.93,
+      "lastMarkPrice": 0.94533831,
+      "sl": {
+        "triggerPrice": 1.116
+      },
+      "tp": {
+        "callbackRatio": 1.59
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775054809623,
+        "clientOid": "mcl_defaul_eulusdt_l_mng5sx1g"
+      }
+    },
+    "USDT-M:PLUMEUSDT:long": {
+      "openedAtTs": 1775052977564,
+      "peakPrice": 0.01035643,
+      "troughPrice": 0.01029,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.353003875968997,
+      "minProfitPct": -0.2906976744185928,
+      "key": "USDT-M:PLUMEUSDT:long",
+      "lastProfitPct": 0.14893410852713818,
+      "lastSeenTs": 1775055134335,
+      "lastObservedPnlUsdt": 0.02844987,
+      "lastObservedPnlTs": 1775055134335,
+      "entryPrice": 0.01032,
+      "lastMarkPrice": 0.01033537,
+      "sl": {
+        "triggerPrice": 0.01028
+      },
+      "tp": {
+        "callbackRatio": 0.83
+      }
+    },
+    "USDT-M:SOLVUSDT:long": {
+      "openedAtTs": 1775053027346,
+      "peakPrice": 0.003529,
+      "troughPrice": 0.003505,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0,
+      "minProfitPct": -0.7082152974504329,
+      "key": "USDT-M:SOLVUSDT:long",
+      "lastProfitPct": -0.7082152974504329,
+      "lastSeenTs": 1775053036733,
+      "lastObservedPnlUsdt": -0.3541,
+      "lastObservedPnlTs": 1775053036733,
+      "entryPrice": 0.00353,
+      "lastMarkPrice": 0.003505,
+      "sl": {
+        "triggerPrice": 0.003506
+      },
+      "tp": {
+        "callbackRatio": 0.66
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775053037938,
+        "clientOid": "mcl_defaul_solvusdt_l_mng4qxrn"
+      }
+    },
+    "USDT-M:CROSSUSDT:long": {
+      "openedAtTs": 1775053204195,
+      "peakPrice": 0.06560161,
+      "troughPrice": 0.06496482,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.92555384615385,
+      "minProfitPct": -0.05412307692307042,
+      "key": "USDT-M:CROSSUSDT:long",
+      "lastProfitPct": 0.92555384615385,
+      "lastSeenTs": 1775053903823,
+      "lastObservedPnlUsdt": 0.18469427,
+      "lastObservedPnlTs": 1775053903823,
+      "entryPrice": 0.065,
+      "lastMarkPrice": 0.06560161,
+      "sl": {
+        "triggerPrice": 0.078
+      },
+      "tp": {
+        "callbackRatio": 0.89
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775053905032,
+        "clientOid": "mcl_defaul_crossusdt_l_mng59itp"
+      }
+    },
+    "USDT-M:PIPPINUSDT:long": {
+      "openedAtTs": 1775053539536,
+      "peakPrice": 0.06405405,
+      "troughPrice": 0.06193,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 2.486480000000002,
+      "minProfitPct": -0.9120000000000017,
+      "key": "USDT-M:PIPPINUSDT:long",
+      "lastProfitPct": 2.486480000000002,
+      "lastSeenTs": 1775054730612,
+      "lastObservedPnlUsdt": 0.248648,
+      "lastObservedPnlTs": 1775054730612,
+      "entryPrice": 0.0625,
+      "lastMarkPrice": 0.06405405,
+      "sl": {
+        "triggerPrice": 0.075
+      },
+      "tp": {
+        "callbackRatio": 2.2
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775054731223,
+        "clientOid": "mcl_defaul_pippinusdt_l_mng5r8bh"
+      }
+    },
+    "USDT-M:XPLUSDT:long": {
+      "openedAtTs": 1775054041701,
+      "peakPrice": 0.0997096,
+      "troughPrice": 0.0983,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 1.228020304568519,
+      "minProfitPct": -0.20304568527919364,
+      "key": "USDT-M:XPLUSDT:long",
+      "lastProfitPct": 1.228020304568519,
+      "lastSeenTs": 1775054366605,
+      "lastObservedPnlUsdt": 0.2455488,
+      "lastObservedPnlTs": 1775054366605,
+      "entryPrice": 0.0985,
+      "lastMarkPrice": 0.0997096,
+      "sl": {
+        "triggerPrice": 0.1182
+      },
+      "tp": {
+        "callbackRatio": 0.85
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775054366915,
+        "clientOid": "mcl_defaul_xplusdt_l_mng5jf7o"
+      }
+    },
+    "USDT-M:WIFUSDT:long": {
+      "openedAtTs": 1775054090687,
+      "peakPrice": 0.1847128,
+      "troughPrice": 0.1830613,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.9359562841530134,
+      "minProfitPct": 0,
+      "key": "USDT-M:WIFUSDT:long",
+      "lastProfitPct": 0.9359562841530134,
+      "lastSeenTs": 1775055084883,
+      "lastObservedPnlUsdt": 0.28072792,
+      "lastObservedPnlTs": 1775055084883,
+      "entryPrice": 0.183,
+      "lastMarkPrice": 0.1847128,
+      "sl": {
+        "triggerPrice": 0.2196
+      },
+      "tp": {
+        "callbackRatio": 0.84
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775055085492,
+        "clientOid": "mcl_defaul_wifusdt_l_mng5ytoa"
+      }
+    },
+    "USDT-M:PROMPTUSDT:long": {
+      "openedAtTs": 1775054179637,
+      "peakPrice": 0.0306898,
+      "troughPrice": 0.03045624,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.9532894736842098,
+      "minProfitPct": 0,
+      "key": "USDT-M:PROMPTUSDT:long",
+      "lastProfitPct": 0.9532894736842098,
+      "lastSeenTs": 1775054376030,
+      "lastObservedPnlUsdt": 0.1903986,
+      "lastObservedPnlTs": 1775054376030,
+      "entryPrice": 0.0304,
+      "lastMarkPrice": 0.0306898,
+      "sl": {
+        "triggerPrice": 0.03648
+      },
+      "tp": {
+        "callbackRatio": 0.7
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775054377235,
+        "clientOid": "mcl_defaul_promptusdt_l_mng5jneo"
+      }
+    },
+    "USDT-M:VVVUSDT:short": {
+      "openedAtTs": 1775054671579,
+      "peakPrice": 7.1957535,
+      "troughPrice": 7.15476653,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.33756052374983175,
+      "minProfitPct": -0.233368157124949,
+      "key": "USDT-M:VVVUSDT:short",
+      "lastProfitPct": 0.33066652737150054,
+      "lastSeenTs": 1775055134335,
+      "lastObservedPnlUsdt": 0.03323397,
+      "lastObservedPnlTs": 1775055134335,
+      "entryPrice": 7.179,
+      "lastMarkPrice": 7.15526145,
+      "sl": {
+        "triggerPrice": 7.252
+      },
+      "tp": {
+        "callbackRatio": 1.37
+      }
+    },
+    "USDT-M:AVAXUSDT:long": {
+      "openedAtTs": 1775054819120,
+      "peakPrice": 9.20587233,
+      "troughPrice": 9.17229919,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.39119225736096097,
+      "minProfitPct": 0,
+      "key": "USDT-M:AVAXUSDT:long",
+      "lastProfitPct": 0.2893895310795992,
+      "lastSeenTs": 1775055134335,
+      "lastObservedPnlUsdt": 0.02653702,
+      "lastObservedPnlTs": 1775055134335,
+      "entryPrice": 9.17,
+      "lastMarkPrice": 9.19653702,
+      "sl": {
+        "triggerPrice": 9.147
+      },
+      "tp": {
+        "callbackRatio": 0.65
+      }
+    },
+    "USDT-M:DODOXUSDT:long": {
+      "openedAtTs": 1775054849132,
+      "peakPrice": 0.01575528,
+      "troughPrice": 0.01556618,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "breakeven",
+      "maxProfitPct": 0.9953846153846199,
+      "minProfitPct": -0.2167948717948631,
+      "key": "USDT-M:DODOXUSDT:long",
+      "lastProfitPct": -0.2167948717948631,
+      "lastSeenTs": 1775054858587,
+      "lastObservedPnlUsdt": -0.06503586,
+      "lastObservedPnlTs": 1775054858587,
+      "entryPrice": 0.0156,
+      "lastMarkPrice": 0.01556618,
+      "sl": {
+        "triggerPrice": 0.0156
+      },
+      "tp": {
+        "callbackRatio": 1.1
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1775054858901,
+        "clientOid": "mcl_defaul_dodoxusdt_l_mng5tyu2"
+      }
+    },
+    "USDT-M:PUMPBTCUSDT:short": {
+      "openedAtTs": 1775055114351,
+      "peakPrice": 0.01599,
+      "troughPrice": 0.01595034,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.060526315789462055,
+      "minProfitPct": -0.1879699248120442,
+      "key": "USDT-M:PUMPBTCUSDT:short",
+      "lastProfitPct": -0.1879699248120442,
+      "lastSeenTs": 1775055134335,
+      "lastObservedPnlUsdt": -0.02277,
+      "lastObservedPnlTs": 1775055134335,
+      "entryPrice": 0.01596,
+      "lastMarkPrice": 0.01599,
+      "sl": {
+        "triggerPrice": 0.01611
+      },
+      "tp": {
+        "callbackRatio": 1.01
+      }
+    }
+  }
+}

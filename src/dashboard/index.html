@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Strategy Signals Dashboard</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar__left">
+        <div class="brand">
+          <span class="brand__mark"></span>
+          <span class="brand__title">Signal Monitor</span>
+        </div>
+        <div class="pill" id="connPill"><span>Connecting…</span></div>
+        <div class="pill pill--muted" id="modePill"><span>—</span></div>
+      </div>
+      <div class="topbar__right">
+        <div class="kv">
+          <span class="kv__k">Server</span>
+          <span class="kv__v" id="serverAddr">—</span>
+        </div>
+        <div class="kv" id="stateAgeWrap">
+          <span class="kv__k">Last update</span>
+          <span class="kv__v" id="lastUpdate">—</span>
+        </div>
+        <div class="kv" id="ageWrap">
+          <span class="kv__k">State age</span>
+          <span class="kv__v" id="stateAge">—</span>
+        </div>
+        <button class="btn" id="reconnectBtn" type="button">Reconnect</button>
+      </div>
+    </header>
+
+    <main class="layout layout--single">
+      <section class="grid">
+        <div class="card" id="broadcastCard">
+          <div class="card__title"><span>Broadcast</span></div>
+          <div class="card__value" id="broadcastState"><span>—</span></div>
+          <div class="card__sub" id="broadcastReason"><span>—</span></div>
+        </div>
+        <div class="card">
+          <div class="card__title"><span>Followers</span></div>
+          <div class="card__value" id="followersCount"><span>—</span></div>
+          <div class="card__sub" id="followersPaused"><span>—</span></div>
+        </div>
+        <div class="card">
+          <div class="card__title"><span>Total UPL</span></div>
+          <div class="card__value" id="totalUpl"><span>—</span></div>
+          <div class="card__sub" id="totalUplSub"><span>Across open positions</span></div>
+        </div>
+        <div class="card">
+          <div class="card__title"><span>Exposure</span></div>
+          <div class="card__value" id="exposureValue"><span>—</span></div>
+          <div class="card__sub" id="exposureSub"><span>—</span></div>
+        </div>
+        <div class="card">
+          <div class="card__title"><span>Protection</span></div>
+          <div class="card__value" id="protectionValue"><span>—</span></div>
+          <div class="card__sub" id="protectionSub"><span>—</span></div>
+        </div>
+        <div class="card">
+          <div class="card__title"><span>Circuit Breaker</span></div>
+          <div class="card__value" id="circuitValue"><span>—</span></div>
+          <div class="card__sub" id="circuitSub"><span>—</span></div>
+        </div>
+      </section>
+
+      <section class="two">
+        <div class="card card--table">
+          <div class="card__title" id="openPositionsTitle"><span>Open Positions (0)</span></div>
+          <div class="tableWrap">
+            <table class="table" id="positionsTable">
+              <thead>
+                <tr>
+                  <th>Time</th>
+                  <th>Symbol</th>
+                  <th>Side</th>
+                  <th>Size</th>
+                  <th>Age</th>
+                  <th>Entry</th>
+                  <th>Mark</th>
+                  <th>UPL</th>
+                  <th>Risk</th>
+                  <th>Stage</th>
+                  <th>Protect</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card card--table">
+          <div class="card__title" id="recentSignalsTitle"><span>Recent Signals (0)</span></div>
+          <div class="tableWrap">
+            <table class="table" id="signalsTable">
+              <thead>
+                <tr>
+                  <th><span>Time</span></th>
+                  <th><span>Symbol</span></th>
+                  <th><span>Side</span></th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>

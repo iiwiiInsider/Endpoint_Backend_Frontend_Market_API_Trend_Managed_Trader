@@ -1,0 +1,18 @@
+{
+  "name": "binance-copytrade-usdm",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "prestart": "node src/tools/stopAll.js",
+    "start": "node src/tools/runAll.js",
+    "stop": "node src/tools/stopAll.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ws": "^8.18.0"
+  }
+}

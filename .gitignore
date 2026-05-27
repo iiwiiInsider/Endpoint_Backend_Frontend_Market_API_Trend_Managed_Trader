@@ -1,0 +1,20 @@
+# Environment / secrets — NEVER commit
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# Python venv
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
