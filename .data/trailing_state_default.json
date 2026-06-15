@@ -2033,6 +2033,64 @@
       "tp": {
         "callbackRatio": 1.01
       }
+    },
+    "USDT-M:MOODENGUSDT:short": {
+      "openedAtTs": 1781351688894,
+      "peakPrice": 0.04077694,
+      "troughPrice": 0.04055594,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.1303022855738361,
+      "minProfitPct": -0.3786804529788256,
+      "key": "USDT-M:MOODENGUSDT:short",
+      "lastProfitPct": 0.08391229366839718,
+      "lastSeenTs": 1781354590205,
+      "lastObservedPnlUsdt": 0.05047692,
+      "lastObservedPnlTs": 1781354590205,
+      "entryPrice": 0.04059,
+      "lastMarkPrice": 0.04055594,
+      "sl": {
+        "triggerPrice": 0.04073
+      },
+      "tp": {
+        "callbackRatio": 0.48
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1781354270050,
+        "clientOid": "mcl_defaul_moodengusd_s_mqccc7sv"
+      }
+    },
+    "USDT-M:MOODENGUSDT:long": {
+      "openedAtTs": 1781353879912,
+      "peakPrice": 0.0407455,
+      "troughPrice": 0.04052,
+      "scaleOut": {
+        "executed": []
+      },
+      "stage": "initial",
+      "maxProfitPct": 0.08485705353311344,
+      "minProfitPct": -0.06488595470206152,
+      "key": "USDT-M:MOODENGUSDT:long",
+      "lastProfitPct": 0.08485705353311344,
+      "lastSeenTs": 1781354810303,
+      "lastObservedPnlUsdt": 0.90123968,
+      "lastObservedPnlTs": 1781354810303,
+      "entryPrice": 0.0405655772464,
+      "lastMarkPrice": 0.0406,
+      "sl": {
+        "triggerPrice": 0.04055
+      },
+      "tp": {
+        "callbackRatio": 0.5
+      },
+      "closing": {
+        "reason": "managed_trailing_stop",
+        "ts": 1781354770300,
+        "clientOid": "mcl_defaul_moodengusd_l_mqccmxkw"
+      }
     }
   }
 }
